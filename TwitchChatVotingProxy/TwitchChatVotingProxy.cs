@@ -84,6 +84,8 @@ namespace TwitchChatVotingProxy
             var votingReceivers = new List<(string Name, IVotingReceiver VotingReceiver)>();
             if (config.ReadValue("EnableVotingTwitch", false))
                 votingReceivers.Add(("Twitch", new TwitchVotingReceiver(config, chaosPipe)));
+            if (config.ReadValue("EnableVotingAltstream", false))
+                votingReceivers.Add(("Altstream", new AltstreamVotingReceiver(config, chaosPipe)));
             if (config.ReadValue("EnableVotingDiscord", false))
                 votingReceivers.Add(("Discord", new DiscordVotingReceiver(config, chaosPipe)));
 

@@ -10,6 +10,7 @@ namespace ConfigApp.Tabs.Voting
         {
             { "General", new GeneralTab() },
             { "Twitch", new TwitchTab() },
+            { "Altstream", new AltstreamTab() },
             { "Discord", new DiscordTab() }
         };
 
